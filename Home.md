@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/openbezel_wordmark_dark.png">
-  <img src="images/openbezel_wordmark_light.png" alt="OpenBezel" width="360">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OpenBezel/openbezel-fw/refs/heads/main/images/openbezel_wordmark.svg">
+  <img src="https://raw.githubusercontent.com/OpenBezel/openbezel-fw/refs/heads/main/images/openbezel_wordmark_light.svg" alt="OpenBezel" width="360">
 </picture>
 
 OpenBezel is open-source firmware for monitor scaler chips. It provides a complete replacement for the
