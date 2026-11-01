@@ -15,7 +15,7 @@ code on a PC.
 
 ## Keys
 
-The intouch156b has four front-panel keys: **UP**, **DOWN**, **ENTER** and **POWER**.
+The intouch156b has four pinhole keys: **UP**, **DOWN**, **ENTER** and **POWER**.
 
 | | menu closed | menu open | editing a value |
 |---|---|---|---|
